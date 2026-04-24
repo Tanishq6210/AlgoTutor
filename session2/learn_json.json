@@ -1,0 +1,112 @@
+[
+    {
+        "roll_no": "10",
+        "name": "Jack Anderson",
+        "height": "5.8",
+        "weight": "73",
+        "math": "77",
+        "science": "80",
+        "english": "76",
+        "history": "79",
+        "computer_science": "94"
+    },
+    {
+        "roll_no": "5",
+        "name": "Emma Brown",
+        "height": "5.5",
+        "weight": "62",
+        "math": "95",
+        "science": "93",
+        "english": "96",
+        "history": "92",
+        "computer_science": "87"
+    },
+    {
+        "roll_no": "9",
+        "name": "Ivy Martinez",
+        "height": "5.4",
+        "weight": "61",
+        "math": "90",
+        "science": "89",
+        "english": "91",
+        "history": "85",
+        "computer_science": "80"
+    },
+    {
+        "roll_no": "6",
+        "name": "Frank Miller",
+        "height": "5.7",
+        "weight": "70",
+        "math": "76",
+        "science": "79",
+        "english": "78",
+        "history": "82",
+        "computer_science": "86"
+    },
+    {
+        "roll_no": "1",
+        "name": "Alice Johnson",
+        "height": "5.6",
+        "weight": "65",
+        "math": "92",
+        "science": "88",
+        "english": "85",
+        "history": "90",
+        "computer_science": "88"
+    },
+    {
+        "roll_no": "8",
+        "name": "Henry Taylor",
+        "height": "6.0",
+        "weight": "78",
+        "math": "84",
+        "science": "86",
+        "english": "82",
+        "history": "84",
+        "computer_science": "88"
+    },
+    {
+        "roll_no": "7",
+        "name": "Grace Lee",
+        "height": "5.3",
+        "weight": "58",
+        "math": "89",
+        "science": "91",
+        "english": "88",
+        "history": "89",
+        "computer_science": "92"
+    },
+    {
+        "roll_no": "3",
+        "name": "Carla Davis",
+        "height": "5.4",
+        "weight": "60",
+        "math": "88",
+        "science": "90",
+        "english": "92",
+        "history": "87",
+        "computer_science": "85"
+    },
+    {
+        "roll_no": "4",
+        "name": "David Wilson",
+        "height": "5.9",
+        "weight": "75",
+        "math": "81",
+        "science": "85",
+        "english": "80",
+        "history": "88",
+        "computer_science": "79"
+    },
+    {
+        "roll_no": "2",
+        "name": "Bob Smith",
+        "height": "5.8",
+        "weight": "72",
+        "math": "78",
+        "science": "82",
+        "english": "79",
+        "history": "75",
+        "computer_science": "91"
+    }
+]

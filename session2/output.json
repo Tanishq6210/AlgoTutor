@@ -1,0 +1,50 @@
+[
+    {
+        "roll_no": "4",
+        "name": "David Wilson",
+        "height": "5.9",
+        "weight": "75",
+        "math": "81",
+        "science": "85",
+        "english": "80",
+        "history": "88",
+        "computer_science": "79",
+        "total_marks": 413
+    },
+    {
+        "roll_no": "3",
+        "name": "Carla Davis",
+        "height": "5.4",
+        "weight": "60",
+        "math": "88",
+        "science": "90",
+        "english": "92",
+        "history": "87",
+        "computer_science": "85",
+        "total_marks": 442
+    },
+    {
+        "roll_no": "1",
+        "name": "Alice Johnson",
+        "height": "5.6",
+        "weight": "65",
+        "math": "92",
+        "science": "88",
+        "english": "85",
+        "history": "90",
+        "computer_science": "88",
+        "total_marks": 443
+    },
+    {
+        "roll_no": "2",
+        "name": "Bob Smith",
+        "height": "5.8",
+        "weight": "72",
+        "math": "78",
+        "science": "82",
+        "english": "79",
+        "history": "75",
+        "computer_science": "91",
+        "total_marks": 405
+    }
+]
